@@ -41,6 +41,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 - [Super GLB Viewer](https://jessyleite.dev/super-glb-viewer/) - View, inspect, edit, compare and optimize GLB/glTF 3D models - multi-engine (Three.js, Babylon.js, PlayCanvas, Unity).
 - [iMeshh glTF Viewer](https://imeshh.com/tools/gltf-viewer) - Free, in-browser glTF/GLB viewer with a path-traced photoreal preview mode.
 - [3D House Planner Material Editor](https://www.3dhouseplanner.com/index2.php) - Free, in-browser glTF/GLB viewer and material editor: inspect models, edit PBR materials and textures, and export GLB. No login required.
+- [Sofa3D 3D Viewer](https://www.sofa3d.com/free-tools/3d-viewer) - Inspect the dimensions and triangle count of local glTF and GLB files in a browser.
 - [F3D](https://github.com/f3d-app/f3d) - Fast and minimalist desktop 3D viewer supporting glTF.
 
 ### Editor Plugins
