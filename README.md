@@ -33,6 +33,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 ### Validation
 - [glTF-Validator](https://github.com/KhronosGroup/glTF-Validator) - Official Khronos validator for glTF 2.0, available as a library and an online service.
 - [CharpstAR GLB Validator](https://charpstar.co/tools/glb-validator) - Free, in-browser check of a GLB against the 3D model rules of Amazon, Shopify, Google and iPhone AR, with fixes that output a new GLB and USDZ. Nothing is uploaded.
+- [GLB Extension Receiver Check](https://kit.chcbz.net/tools/gltf-required-extension-receiver-check/#meshopt-names) - Compare a local GLB or glTF file's required and optional extension declarations with a receiver support list without loading geometry or textures.
 
 ### Viewers
 - [glTF Viewer](https://gltf-viewer.donmccurdy.com/) - Drag-and-drop glTF/GLB viewer in the browser, by Don McCurdy.
