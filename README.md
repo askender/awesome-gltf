@@ -51,7 +51,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 
 ### Loaders & SDKs
 - [model-viewer](https://github.com/google/model-viewer) - Easily display interactive 3D models on the web and in AR with a single web component.
-- [tinygltf](https://github.com/syoyo/tinygltf) - Header-only C11 glTF 2.0 library.
+- [tinygltf](https://github.com/syoyo/tinygltf) - C11-first glTF 2.0 loader and writer with a separately compiled C implementation.
 - [cgltf](https://github.com/jkuhlmann/cgltf) - Single-file glTF 2.0 loader and writer written in C99.
 - [fastgltf](https://github.com/spnda/fastgltf) - Modern C++17/C++20 glTF 2.0 library focused on speed, correctness, and usability.
 - [glTF-SDK](https://github.com/microsoft/glTF-SDK) - Microsoft's C++ Software Development Kit for glTF.
