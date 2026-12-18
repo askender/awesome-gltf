@@ -44,6 +44,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 - [3D House Planner Material Editor](https://www.3dhouseplanner.com/index2.php) - Free, in-browser glTF/GLB viewer and material editor: inspect models, edit PBR materials and textures, and export GLB. No login required.
 - [Sofa3D 3D Viewer](https://www.sofa3d.com/free-tools/3d-viewer) - Inspect the dimensions and triangle count of local glTF and GLB files in a browser.
 - [F3D](https://github.com/f3d-app/f3d) - Fast and minimalist desktop 3D viewer supporting glTF.
+- [Voxel3D Local GLB/glTF Viewer](https://voxel3d.app/en/glb-viewer) - Preview GLB and glTF files locally in the browser, with support for accompanying textures and buffers.
 
 ### Editor Plugins
 - [glTF Tools for VS Code](https://github.com/AnalyticalGraphicsInc/gltf-vscode) - VS Code extension for viewing and editing glTF files.
