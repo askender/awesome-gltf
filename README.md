@@ -78,6 +78,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 - [Shapeweld FBX to VRM](https://shapeweld.com/tools/fbx-to-vrm) - Browser tool that converts a rigged FBX, GLB or glTF to VRM, the glTF-based avatar format, and maps the skeleton to the VRM humanoid.
 - [Unity Asset Exporter](https://extractunitypackage.com) - Free in-browser tool that opens .unitypackage files and exports textured glTF/GLB (and VRM for humanoid avatars). Files stay local.
 - [CharpstAR Free 3D Product Renders](https://charpstar.co/tools/free-product-renders) - Upload a GLB and get studio renders from four angles, on white and as transparent PNGs, plus a 360 turntable video, sent by email. Free, no watermark.
+- [Seele AI](https://www.seeles.ai/3d-generator) - Convert a reference image into a 3D game asset with a target polygon count and export it as GLB on a paid plan.
 
 ### Engines & Engine Integrations
 - [UnityGLTF](https://github.com/KhronosGroup/UnityGLTF) - Runtime glTF 2.0 Loader for Unity3D.
