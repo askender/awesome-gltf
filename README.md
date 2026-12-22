@@ -93,6 +93,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 ## Learning
 - [glTF Tutorials](https://github.com/KhronosGroup/glTF-Tutorials) - Official Khronos glTF tutorials.
 - [glTF ORM Textures in Blender](https://mapgrain.app/gltf-material) - Connect occlusion, roughness and metallic channels in Blender and check the exported GLB against a sample material.
+- [BlenderAPI glTF Format Lab](https://blenderapi.com/render-glossary/geometry/gltf-format) - Interactive glTF and GLB export lab covering bytes, ORM packing, Y-up axes, and material extensions.
 
 ## References
 - [glTF™ 2.0 Specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) - The official glTF 2.0 specification.
