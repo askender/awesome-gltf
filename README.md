@@ -89,6 +89,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 ## Sample Assets
 - [glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) - An assortment of assets that demonstrate features and capabilities of the glTF format.
 - [SceneCrate CC0 GLB Scene Packs](https://scenecrate.com/free-3d-game-assets) - Nine self-contained binary glTF 2.0 (GLB) game scenes in two LOD tiers with SHA-256 checksums, JSON colliders, and local Three.js viewers under CC0 1.0.
+- [Horrd light fixtures](https://horrd.com/models/lighting/) - CC0 GLB models with and without `KHR_lights_punctual` for comparing point light and spotlight imports.
 
 ## Learning
 - [glTF Tutorials](https://github.com/KhronosGroup/glTF-Tutorials) - Official Khronos glTF tutorials.
