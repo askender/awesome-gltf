@@ -75,6 +75,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 - [glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) - Blender glTF 2.0 importer and exporter.
 - [OpenSKP](https://github.com/iamahsanmehmood/openskp) - Converts SketchUp (.skp) files to glTF/GLB without SketchUp, with libraries for Python, TypeScript, .NET, Dart, C++ and Rust.
 - [assimp](https://github.com/assimp/assimp) - Open Asset Import Library; loads 40+ 3D file formats, including glTF.
+- [GRI robot-models](https://globalrobotindex.com/en/3d-models?utm_source=github&utm_medium=referral&utm_campaign=robot_tools&utm_content=awesome_gltf) - Converts URDF, MJCF and Xacro robot descriptions to GLB with separate parts and a source manifest.
 - [Shapeweld FBX to VRM](https://shapeweld.com/tools/fbx-to-vrm) - Browser tool that converts a rigged FBX, GLB or glTF to VRM, the glTF-based avatar format, and maps the skeleton to the VRM humanoid.
 - [Unity Asset Exporter](https://extractunitypackage.com) - Free in-browser tool that opens .unitypackage files and exports textured glTF/GLB (and VRM for humanoid avatars). Files stay local.
 - [CharpstAR Free 3D Product Renders](https://charpstar.co/tools/free-product-renders) - Upload a GLB and get studio renders from four angles, on white and as transparent PNGs, plus a 360 turntable video, sent by email. Free, no watermark.
