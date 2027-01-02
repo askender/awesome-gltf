@@ -85,6 +85,7 @@ glTF 2.0 describes a full scene — geometry, PBR materials, animations and the 
 - [GLTFUtility](https://github.com/Siccity/GLTFUtility) - Simple GLTF importer for Unity.
 - [UniVRM](https://github.com/vrm-c/UniVRM) - glTF-based VRM format implementation for Unity.
 - [three-vrm](https://github.com/pixiv/three-vrm) - Use VRM (built on glTF) with three.js.
+- [Space3d glTF loader](https://github.com/SpaceCorps/Space3d/blob/main/src/crates/space3d-assets/src/loaders/gltf.rs) - Rust importer for glTF 2.0 and GLB meshes, metallic-roughness materials and scene nodes.
 
 ## Sample Assets
 - [glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) - An assortment of assets that demonstrate features and capabilities of the glTF format.
